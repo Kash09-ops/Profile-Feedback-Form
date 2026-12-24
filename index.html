@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <header>
+        <h1>Profile Feedback Form</h1>
+        <p>Thank you for visiting my profile! I'd love to hear your feedback!.</p>
+      </header>
+
+      <body>
+        <form action="" method="POST">
+          <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name (required) :</label>
+            <input type="text" id="name" name="name" placeholder="e.g., John Doe" required size="20"/>
+
+            <label for="email">Email address (required):</label>
+            <input required type="email" id="email" name="email" placeholder="example@email.com" size="20"/>
+
+            <label for="age">Age (optional):</label>
+            <input id="age" type="number" min="3" max="100" name="age"/>
+          </fieldset>
+
+          <fieldset>
+            <legend>
+              Are you satisfied with my profile?
+            </legend>
+
+             <input type="radio" id="yes" name="satisfaction" value="yes"/>
+            <label for="yes">Yes</label>
+           
+            <input type="radio" id="no" name="satisfaction" value="no"/>
+            <label for="no">No</label>
+            
+          </fieldset>
+
+          <fieldset>
+            <legend>How did you find me?</legend>
+
+            <input type="checkbox" id="applied" name="find me thru" value="applied"/>
+            <label for="applied">LinkedIn</label>
+            
+            <input type="checkbox" id="social media" name="find me thru" value="social media"/>
+            <label for="social media">GitHub</label>
+
+            <input type="checkbox" name="find me thru" id="Referral/Friend" value="Referral/Friend"/>
+            <label for="Referral/Friend">Referral / Friend</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Ratings</legend>
+
+            <label for="rating">How would you rate my profile?</label>
+            <select name="rating" id="rating">
+              <option value="poor">Poor</option>
+              <option value="satisfactory">Satisfactory</option>
+              <option value="good">Good</option>
+              <option value="very good">Very Good</option>
+              <option selected value="excellent">Excellent</option>
+            </select>
+          </fieldset>
+
+          <label for="suggestions">Suggested areas of improvement?</label>
+          <textarea id="suggestions" name="suggestions" rows="10" cols="30"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </body>
+  </body>
+</html>
